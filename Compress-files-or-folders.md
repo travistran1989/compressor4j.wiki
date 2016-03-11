@@ -1,5 +1,3 @@
-### Compressing files or folders
-
 To compress files or folders, you could use as the following example:
 
     public static void write() throws Exception {
