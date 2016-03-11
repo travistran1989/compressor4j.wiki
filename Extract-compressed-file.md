@@ -1,4 +1,3 @@
-### Extract compressed file
 To compress files or folders, you could use as the following example:
 
     public static void read() throws Exception {
